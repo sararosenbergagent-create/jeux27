@@ -1,7 +1,7 @@
 {
  "name": "Les quatre jeux",
  "short_name": "Les jeux",
- "description": "Les quatre jeux de campagne : bingo, qui a dit, thermomètre, snake",
+ "description": "Les quatre jeux de campagne",
  "lang": "fr",
  "start_url": "./",
  "scope": "./",
